@@ -5,7 +5,7 @@
 **Bolikhata** is a voice-first digital *khata* (ledger) built for small Indian shopkeepers during the **Scaler × Wispr Flow Hackathon 2026 (*India Runs on Voice*)**. Instead of stopping to type names, items, and amounts during rush hour, merchants simply speak in natural Hinglish—and Bolikhata converts speech into structured, auditable ledger entries in real time.
 
 **Demo Video:** - https://youtu.be/zkSCVJBnJ3Y 
-**Pitch Deck:** [View PDF](#)  
+
 
 ---
 
