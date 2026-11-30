@@ -1,0 +1,6 @@
+# .gitignore and .dockerignore
+node_modules
+.env
+backend/.env
+frontend/.env
+frontend/dist

@@ -1,0 +1,13 @@
+# .gitignore and .dockerignore
+# node_modules
+# .env
+# backend/.env
+# frontend/.env
+# frontend/dist
+
+node_modules/
+.env
+backend/.env
+frontend/.env
+frontend/dist/
+.DS_Store

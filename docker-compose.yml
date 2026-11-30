@@ -1,0 +1,55 @@
+
+services:
+  app:
+    build:
+      env_file:
+      - ./backend/.env
+      context: .
+      dockerfile: Dockerfile
+    container_name: bolikhata-app
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+      MONGO_URI: mongodb://mongo:27017/bolikhata
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+    depends_on:
+      - mongo
+    restart: unless-stopped
+
+  mongo:
+    image: mongo:7
+    container_name: bolikhata-mongo
+    volumes:
+      - mongo_data:/data/db
+    restart: unless-stopped
+
+volumes:
+  mongo_data:
+
+
+
+# services:
+#   app:
+#     build: .
+#     container_name: bolikhata-app
+#     ports:
+#       - "3000:3000"
+#     environment:
+#       - PORT=3000
+#       # - MONGO_URI=mongodb://mongo:27017/bolikhata
+
+#       # - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+#       
+#       - mongo
+#     restart: unless-stopped
+
+#   mongo:
+#     image: mongo:7
+#     container_name: bolikhata-mongo
+#     volumes:
+#       - mongo_data:/data/db
+#     restart: unless-stopped
+
+# volumes:
+#   mongo_data:
