@@ -2,10 +2,10 @@
 services:
   app:
     build:
-      env_file:
-      - ./backend/.env
       context: .
       dockerfile: Dockerfile
+    env_file:
+      - ./backend/.env
     container_name: bolikhata-app
     ports:
       - "3000:3000"
